@@ -1,39 +1,65 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>New Contact</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="new-contact.html">New Contact</a>
-    <a href="view-contacts.html">View Contacts</a>
-</nav>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo">EMPLOYEE MANAGEMENT SYSTEM</div>
+        <div class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="new-contact.html" class="active">NEW CONTACT</a>
+            <a href="view-contacts.html">VIEW CONTACTS</a>
+        </div>
+    </nav>
 
-<div class="container">
-    <h2>Add New Employee</h2>
-
-    <form>
-        <label>Full Name:</label><br>
-        <input type="text"><br><br>
-
-        <label>Email:</label><br>
-        <input type="email"><br><br>
-
-        <label>Phone:</label><br>
-        <input type="text"><br><br>
-
-        <label>Department:</label><br>
-        <input type="text"><br><br>
-
-        <label>Position:</label><br>
-        <input type="text"><br><br>
-
-        <button type="submit">Submit</button>
-    </form>
+    <!-- CONTROL BAR -->
+<div class="control-bar">
+    <div class="dashboard">
+        <span class="hamburger">&#9776;</span>
+    </div>
+    <div class="profile-interface" id="profileInterface"></div>
 </div>
 
+    <!-- FORM CONTAINER -->
+    <div class="container">
+        <h2>Add New Employee</h2>
+
+        <form id="employeeForm">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" required placeholder="John Doe">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required placeholder="john@email.com">
+
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" required placeholder="0712345678">
+
+            <label for="department">Department</label>
+            <input type="text" id="department" placeholder="IT">
+
+            <label for="position">Position</label>
+            <input type="text" id="position" placeholder="Software Engineer">
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="msg"></div>
+    </div>
+
+    <!-- CONFIRMATION MODAL -->
+    <div id="confirmBox">
+        <div class="box">
+            <p>Are you sure you want to submit?</p>
+            <button class="yes">👍 Yes</button>
+            <button class="no">👎 No</button>
+        </div>
+    </div>
+
 </body>
+<script src="main.js"></script>
 </html>
